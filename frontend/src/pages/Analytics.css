@@ -1,0 +1,162 @@
+.analytics-container {
+    padding: 3rem 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.analytics-container h1 {
+    text-align: center;
+    margin-bottom: 3rem;
+    color: var(--text-color-primary);
+    font-size: 2.5rem;
+    font-weight: 700;
+    background: var(--gradient-primary);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.analytics-image-container {
+    max-width: 1000px;
+    margin: 0 auto 4rem;
+    border: 1px solid var(--glass-border);
+    background-color: var(--bg-color-card);
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+}
+
+.analytics-image {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.loading-text {
+    color: var(--text-color-secondary);
+    font-size: 1.1rem;
+    letter-spacing: 1px;
+}
+
+.threat-history-section {
+    margin-top: 4rem;
+}
+
+.threat-history-section h2 {
+    color: var(--text-color-primary);
+    margin-bottom: 2rem;
+    font-size: 1.8rem;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.threat-history-section h2::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: linear-gradient(to right, var(--glass-border), transparent);
+}
+
+.table-responsive {
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid var(--glass-border);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.threat-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--glass-bg);
+}
+
+.threat-table th,
+.threat-table td {
+    padding: 1.25rem 1.5rem;
+    text-align: left;
+    border-bottom: 1px solid var(--glass-border);
+}
+
+.threat-table th {
+    background-color: rgba(15, 23, 42, 0.8);
+    font-weight: 600;
+    color: var(--accent-color-blue);
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+}
+
+.threat-table tbody tr {
+    transition: background-color 0.2s ease;
+}
+
+.threat-table tbody tr:hover {
+    background-color: rgba(255, 255, 255, 0.03);
+}
+
+.threat-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.threat-table td:first-child {
+    font-weight: 700;
+    color: var(--accent-color-aqua);
+    width: 80px;
+    text-align: center;
+}
+
+.threat-table td:nth-child(2) {
+    font-weight: 500;
+    color: var(--text-color-primary);
+}
+
+/* Updated nth-child(3) for the Type column */
+.threat-table td:nth-child(3) {
+    text-align: center;
+    width: 120px;
+}
+
+.threat-type-tag {
+    display: inline-block;
+    padding: 0.25rem 0.75rem;
+    border-radius: 99px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    background-color: rgba(255, 255, 255, 0.05);
+    color: var(--text-color-secondary);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.threat-type-tag.gun {
+    background-color: rgba(239, 68, 68, 0.1);
+    color: #ef4444;
+    border-color: rgba(239, 68, 68, 0.2);
+}
+
+.threat-type-tag.knife {
+    background-color: rgba(245, 158, 11, 0.1);
+    color: #f59e0b;
+    border-color: rgba(245, 158, 11, 0.2);
+}
+
+/* Added nth-child(4) for the Timestamp column */
+.threat-table td:nth-child(4) {
+    color: var(--text-color-secondary);
+    font-family: 'JetBrains Mono', 'Fira Code', monospace;
+    font-size: 0.9rem;
+}
+
+.no-data {
+    text-align: center !important;
+    color: var(--text-color-secondary);
+    font-style: italic;
+    padding: 4rem !important;
+}

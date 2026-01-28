@@ -1,0 +1,67 @@
+:root {
+  --bg-color-main: #0b1120;
+  --bg-color-card: #161e31;
+  --bg-color-input: #1e293b;
+  --text-color-primary: #f8fafc;
+  --text-color-secondary: #94a3b8;
+  --accent-color-blue: #38bdf8;
+  /* lightblue */
+  --accent-color-aqua: #2dd4bf;
+  /* aqua */
+  --accent-color-white: #ffffff;
+  --accent-color-red: #ef4444;
+  --accent-color-green: #10b981;
+  --font-family: 'Outfit', 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
+  --glass-bg: rgba(22, 30, 49, 0.7);
+  --glass-border: rgba(255, 255, 255, 0.1);
+  --gradient-primary: linear-gradient(135deg, #38bdf8 0%, #2dd4bf 100%);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-color-main);
+  color: var(--text-color-primary);
+  font-family: var(--font-family);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+a {
+  color: var(--accent-color-blue);
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  font-family: inherit;
+}
+
+::selection {
+  background-color: rgba(45, 212, 191, 0.3);
+  color: var(--text-color-primary);
+}
+
+/* Scrollbar styles for detailed aesthetic */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-color-main);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--bg-color-input);
+  border-radius: 10px;
+  border: 2px solid var(--bg-color-main);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-color-blue);
+}
