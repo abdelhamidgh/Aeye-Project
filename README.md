@@ -1,8 +1,3 @@
-Hello Abdel-Hamid! It’s great to see your work on the **Aeye** project. As the AI Engineer, you handled the most technically complex part of the system—the real-time detection model.
-
-Based on your role in the documentation, here is a clean, professional, and concise `README.md` for your GitHub profile.
-
----
 
 # Aeye: AI-Powered Real-Time Violence Detection
 
@@ -95,3 +90,4 @@ The model was trained on the Roboflow Weapon Detection dataset (guns, knives, an
 **Developed by:** Abdel-Hamid Ghannam 
 
 Would you like me to create a more detailed technical blog post based on your training loss functions like **Box Loss** and **DFL**?
+
