@@ -87,7 +87,7 @@ The model was trained on the Roboflow Weapon Detection dataset (guns, knives, an
 
 ---
 
-**Developed by:** Abdel-Hamid Ghannam 
+**DEMO :** https://drive.google.com/drive/folders/13b3O2n0zwyr2QwSQY0gJjn8OhJMzK4vM?usp=drive_link
 
-Would you like me to create a more detailed technical blog post based on your training loss functions like **Box Loss** and **DFL**?
+
 
